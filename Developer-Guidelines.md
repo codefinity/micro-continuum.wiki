@@ -17,7 +17,7 @@ To maintain the quality of this project, it is of important the developers must 
 
 As far as possible the project follows the set of practical guidelines established in Robert Martin's Book, [Clean Code: A Handbook of Agile Software Craftsmanship](https://www.pearson.com/us/higher-education/program/Martin-Clean-Code-A-Handbook-of-Agile-Software-Craftsmanship/PGM63937.html)
 
-Though, not required, it's recommended that developers make themselves aware of the coding standards by reading this book.
+Though not required, it's recommended that developers make themselves aware of the coding standards by reading this book.
 
 ## Technologies
 
