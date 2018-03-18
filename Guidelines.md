@@ -1,1 +1,1 @@
-# GUidelines
+# Guidelines
