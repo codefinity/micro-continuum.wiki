@@ -11,6 +11,7 @@ To maintain the quality of this project, the developers must either be knowledge
 * SOLID
 * Reactive 
 * 12 Factor Apps
+* GOF Design Patterns
 
 ## Technologies
 
