@@ -1,53 +1,53 @@
 # Guidelines
 
-To maintain the quality of this project, the developers must either be knowledgeable about the following Development Methodologies and Technologies or make themselves aware of them before becoming a contributor
+## Methodologies
 
-Having knowing all of these at once is not required. The contributor must first identify the area in which he needs to contribute and gain knowledge in technologies used in that area.
+To maintain the quality of this project, the developers must either be knowledgeable about the following Development Methodologies or make themselves aware of them before becoming a contributor.
 
-##Methodologies
-
-* Domain Driven Design
-* Behaviour Driven Design
+* DDD (Domain Driven Design)
+* BDD (Behaviour Driven Design)
 * CQRS (Command Query Responsibility Segregation)
 * TDD (Test-driven Development)
 * SOLID
 * Reactive 
 * 12 Factor Apps
 
-##Technologies
+## Technologies
 
-###UI
+Having knowledge of all of these at once is not required. The contributor can contribute to any part of the project, in the technology he is comfortable with. 
+
+### UI
 * React Js
 * Redux
-###Frameworks
+### Frameworks
 * Spring Boot
 * Spring Cloud
 * WebFlux
-###Security
+### Security
 * jjwt
 * Spring Security
-###Database
+### Database
 * Mongo Db, Community Edition, v3.6
 * Redis
-###Deployment
+### Deployment
 * Docker, Community Edition, version 17.12.1-ce
 * Ubuntu 16.04
-###Testing
+### Testing
 * Junit
 * REST-Assured
 * Cucumber
-###Integration
+### Integration
 * Rabbit MQ
-###Build
+### Build
 * Travis CI
-###Dependency Management
+### Dependency Management
 * Maven
 * NPM
-###Source Repository
+### Source Repository
 * Git
-###IDE
+### IDE
 * Eclipse Oxygen
 * VS Code
-###Documentation
+### Documentation
 * Swager
 
