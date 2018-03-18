@@ -2,7 +2,7 @@
 
 ## Methodologies
 
-To maintain the quality of this project, the developers must either be knowledgeable about the following Development Methodologies or make themselves aware of them before becoming a contributor.
+To maintain the quality of this project, it is of important the developers must either be knowledgeable about the following Development Methodologies or make themselves aware of them before becoming a contributor.
 
 * DDD (Domain Driven Design)
 * BDD (Behaviour Driven Design)
