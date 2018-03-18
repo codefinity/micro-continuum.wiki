@@ -13,6 +13,12 @@ To maintain the quality of this project, the developers must either be knowledge
 * 12 Factor Apps
 * GOF Design Patterns
 
+## Coding Standards
+
+As far as possible the project follows the set of practical guidelines established in Robert Martin's Book, [Clean Code: A Handbook of Agile Software Craftsmanship](https://www.pearson.com/us/higher-education/program/Martin-Clean-Code-A-Handbook-of-Agile-Software-Craftsmanship/PGM63937.html)
+
+Though, not required, it's recommended that developers make themselves aware of the coding standards by reading this book.
+
 ## Technologies
 
 Having knowledge of all of these at once is not required. The contributor can contribute to any part of the project, in the technology he is comfortable with. 
@@ -50,5 +56,5 @@ Having knowledge of all of these at once is not required. The contributor can co
 * Eclipse Oxygen
 * VS Code
 ### Documentation
-* Swager
+* Swagger
 
