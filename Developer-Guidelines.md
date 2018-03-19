@@ -19,6 +19,14 @@ As far as possible the project follows the set of practical guidelines establish
 
 Though not required, it's recommended that developers make themselves aware of the coding standards by reading this book.
 
+## Setting Up The Development Environment
+
+Refer to [Getting Started With Development](https://docs.google.com/document/d/1wvP54ux3oxZCB2isZbwMjo3kQ1b-efL1p2AYQ4UU0l4/edit#heading=h.zeufkanvoknc) section of the [Design Document](https://docs.google.com/document/d/1wvP54ux3oxZCB2isZbwMjo3kQ1b-efL1p2AYQ4UU0l4).
+
+## Design Document 
+
+A comprehensive [design document](https://docs.google.com/document/d/1wvP54ux3oxZCB2isZbwMjo3kQ1b-efL1p2AYQ4UU0l4) is maintained for the project.
+
 ## Technologies
 
 Having knowledge of all of these at once is not required. The contributor can contribute to any part of the project, in the technology he is comfortable with. 
