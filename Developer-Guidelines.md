@@ -25,7 +25,7 @@ Refer to [Getting Started With Development](https://docs.google.com/document/d/1
 
 ## Design Document 
 
-A comprehensive [design document](https://docs.google.com/document/d/1wvP54ux3oxZCB2isZbwMjo3kQ1b-efL1p2AYQ4UU0l4) is maintained for the project.
+A comprehensive [design document](https://docs.google.com/document/d/1wvP54ux3oxZCB2isZbwMjo3kQ1b-efL1p2AYQ4UU0l4/edit?usp=sharing) is maintained for the project.
 
 ## Work Items
 
