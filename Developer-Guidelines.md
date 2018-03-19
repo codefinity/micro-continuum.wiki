@@ -27,6 +27,10 @@ Refer to [Getting Started With Development](https://docs.google.com/document/d/1
 
 A comprehensive [design document](https://docs.google.com/document/d/1wvP54ux3oxZCB2isZbwMjo3kQ1b-efL1p2AYQ4UU0l4) is maintained for the project.
 
+## Work Items
+
+List and the Status of work items can be found [here](https://docs.google.com/spreadsheets/d/1rKrd99AEa7-aiOYxYn8OJs9_wE1HdgWNd7__xUKWEsQ). Contributors can pick pending item of their choice and start contributing.
+
 ## Technologies
 
 Having knowledge of all of these at once is not required. The contributor can contribute to any part of the project, in the technology he is comfortable with. 
